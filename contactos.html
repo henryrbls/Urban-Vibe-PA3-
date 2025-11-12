@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctanos - UrbanVibe</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        /* --- Estilo adicional solo para el formulario --- */
+        .form-contacto {
+            max-width: 600px;
+            margin: 40px auto;
+            padding: 30px;
+            background-color: rgba(255, 255, 255, 0.05);
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(255, 255, 255, 0.1);
+        }
+        .form-contacto label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 6px;
+        }
+        .form-contacto input,
+        .form-contacto textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 20px;
+            border: none;
+            border-radius: 5px;
+            background-color: rgba(255, 255, 255, 0.1);
+            color: #fff;
+            font-size: 16px;
+        }
+        .form-contacto input::placeholder,
+        .form-contacto textarea::placeholder {
+            color: #ccc;
+        }
+        .form-contacto button {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            background-color: #e91e63;
+            color: #fff;
+            font-weight: bold;
+            border: none;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .form-contacto button:hover {
+            background-color: #c2185b;
+        }
+        .info-contacto {
+            text-align: center;
+            margin-top: 20px;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+    <header class="fixed">
+        <nav>
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="blog.html">Blog</a></li>
+                <li><a href="galeria.html">Galería</a></li>
+                <li><a href="videos.html">Videos</a></li>
+                <li><a href="nosotros.html">Nosotros</a></li>
+                <li><a href="contactos.html" class="activo">Contáctanos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="contenido">
+        <h2>Contáctanos</h2>
+        <p>
+            En <strong>UrbanVibe</strong> nos encanta escuchar nuevas ideas, proyectos y colaboraciones. 
+            Si deseas comunicarte con nosotros, completa el siguiente formulario y te responderemos lo antes posible.
+        </p>
+
+        <form class="form-contacto" onsubmit="alert('Mensaje enviado correctamente. ¡Gracias por contactarte con UrbanVibe!'); return false;">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Escribe tu nombre" required>
+
+            <label for="correo">Correo electrónico</label>
+            <input type="email" id="correo" name="correo" placeholder="ejemplo@correo.com" required>
+
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" placeholder="Escribe tu mensaje aquí..." required></textarea>
+
+            <button type="submit">Enviar mensaje</button>
+        </form>
+
+        <p class="info-contacto">
+            También puedes escribirnos directamente a: <strong>60972249@gmail.com</strong>
+        </p>
+    </main>
+
+    <footer>
+        <p>© 2025 UrbanVibe | Diseñado por Henry Robles Berrospi.</p>
+    </footer>
+</body>
+</html>
